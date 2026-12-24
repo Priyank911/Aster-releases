@@ -22,7 +22,7 @@ You browse as usual. Your AI agent works beside you in a Space of its own, using
 - **You approve what matters.** Purchases, messages, deletions and uploads wait for your answer. You enter passwords and card details yourself.
 - **Separate Spaces.** Agents cannot read or control your personal tabs.
 - **Vault.** Files, notes and skills that agents can use again. Items you mark as private are never shown to them.
-- **Phone control.** Send tasks and answer approvals from Telegram or Discord.
+- **Phone control.** Send tasks and answer approvals from Telegram or Discord. When a task needs you for a check, a password or a code, open the link and do that step on your phone.
 - **Everyday tools.** Import from Chrome, a command palette, phone and tablet page sizes, and developer tools.
 
 Aster has no AI model of its own. It works with Claude Code, Codex, VS Code Copilot, Antigravity and opencode.
@@ -36,6 +36,14 @@ You need a 64-bit Intel or AMD computer. There is no Mac version yet.
 Open the `.exe` file. It needs no administrator rights.
 
 Aster is not signed yet, so Windows may show "Windows protected your PC". Check that the file came from this page, then press **More info** and **Run anyway**.
+
+### Linux, one command
+
+```sh
+curl -fsSL https://tryaster.xyz/install.sh | sh
+```
+
+It picks the right file for your system, checks it and installs it. You can [read the script](https://tryaster.xyz/install.sh) first. To install by hand instead, use one of the next two sections.
 
 ### Ubuntu, Debian and Mint
 
@@ -85,6 +93,7 @@ Your data stays. To remove it too, delete the `.aster` folder in your home folde
 - History, sign-ins and Vault files are stored on your computer, in the `.aster` folder.
 - The parts of a page that an agent reads go to the company that runs its AI model.
 - Telegram and Discord messages are not end-to-end encrypted.
+- When you do a step from your phone, the page and what you type pass through `go.tryaster.xyz`, encrypted with a key that is only in your link. You can turn this off in **Settings**, **Phone**.
 - Aster asks GitHub for the newest version number a few times a day.
 
 ## Problems
@@ -94,4 +103,4 @@ Your data stays. To remove it too, delete the `.aster` folder in your home folde
 | `aster` is not found | Open a new terminal. |
 | Your agent does not know `/aster` | Run `aster install-skill`, then restart the agent. |
 | Something else does not work | Run `aster doctor` and follow what it says. |
-| A site asks if you are human | Answer it yourself. Aster never does this for you. |
+| A site asks if you are human | Answer it yourself, in Aster or from the link on your phone. Aster never does this for you. |
